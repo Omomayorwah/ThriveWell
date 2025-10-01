@@ -98,7 +98,7 @@ function ProfessionalDashboard() {
         <div className="flex justify-between items-center mb-4">
           <div>
             <h2 className="text-2xl font-bold">CompetenceScore</h2>
-            <p className="opacity-90">Your professional expertise rating</p>
+            <p className="opacity-90">Professional expertise rating</p>
           </div>
           <div className="text-right">
             <div className="text-4xl font-bold">{user.competenceScore || 85}</div>
